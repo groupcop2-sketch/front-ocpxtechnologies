@@ -6,6 +6,7 @@ import { Process } from "@/components/sections/Process";
 import { Projects } from "@/components/sections/Projects";
 import { Services } from "@/components/sections/Services";
 import { Technologies } from "@/components/sections/Technologies";
+import { Team } from "@/components/sections/Team";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { ValueProposition } from "@/components/sections/ValueProposition";
 import { WhyOcpx } from "@/components/sections/WhyOcpx";
@@ -31,6 +32,7 @@ export default function HomePage() {
       <Hero />
       <TrustBar />
       <About />
+      <Team />
       <Services />
       <ValueProposition />
       <Process />
