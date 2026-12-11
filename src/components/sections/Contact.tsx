@@ -18,7 +18,23 @@ export function Contact() {
             title={contactContent.title}
             lead={contactContent.lead}
           />
-          <dl className="mt-8 space-y-4 text-sm">
+          <h3 className="mt-10 font-display text-xs font-semibold uppercase tracking-[0.2em] text-blue">
+            {contactContent.stepsLabel}
+          </h3>
+          <ol className="mt-5 space-y-5">
+            {contactContent.steps.map((step, index) => (
+              <li key={step.title} className="flex gap-4">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue font-display text-sm font-bold text-white">
+                  {index + 1}
+                </span>
+                <div>
+                  <p className="font-display text-base font-semibold text-navy">{step.title}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-neutral">{step.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <dl className="mt-10 space-y-4 border-t border-navy/8 pt-8 text-sm">
             <div>
               <dt className="font-display font-semibold text-navy">Operación</dt>
               <dd className="mt-1 text-neutral">{location.country}</dd>

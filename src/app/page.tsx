@@ -1,6 +1,5 @@
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
-import { FinalCta } from "@/components/sections/FinalCta";
 import { Hero } from "@/components/sections/Hero";
 import { Process } from "@/components/sections/Process";
 import { Projects } from "@/components/sections/Projects";
@@ -39,7 +38,6 @@ export default function HomePage() {
       <Technologies />
       <Projects />
       <WhyOcpx />
-      <FinalCta />
       <Contact />
     </>
   );

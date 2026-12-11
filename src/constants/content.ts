@@ -145,16 +145,25 @@ export const whyContent = {
   ],
 } as const;
 
-export const finalCtaContent = {
-  title: "¿Tienes un proyecto en mente?",
-  body: "Conversemos sobre el problema que quieres resolver y evaluemos cómo la tecnología puede ayudarte.",
-  cta: cta.primary,
-} as const;
-
 export const contactContent = {
   eyebrow: "Contacto",
-  title: "Cuéntanos qué necesitas resolver",
-  lead: "Completa el formulario y un miembro del equipo revisará tu mensaje. Mientras más contexto nos des, mejor podremos orientarte.",
+  title: "¿Tienes un proyecto en mente?",
+  lead: "Conversemos sobre el problema que quieres resolver y evaluemos cómo la tecnología puede ayudarte.",
+  stepsLabel: "Qué pasa después",
+  steps: [
+    {
+      title: "Nos cuentas el reto",
+      text: "Completa el formulario. Mientras más contexto nos des, mejor podremos orientarte.",
+    },
+    {
+      title: "Revisamos tu mensaje",
+      text: "Un miembro del equipo lo analiza y se pone en contacto contigo.",
+    },
+    {
+      title: "Te proponemos una ruta",
+      text: "Agendamos una conversación y definimos juntos los siguientes pasos.",
+    },
+  ],
   success:
     "Mensaje enviado correctamente. Nuestro equipo se pondrá en contacto contigo.",
   error:
