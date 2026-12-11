@@ -174,14 +174,28 @@ export const contactContent = {
 export const projectsContent = {
   eyebrow: "Proyectos",
   title: "Casos de éxito",
-  lead: "Catálogo de soluciones que hemos desarrollado. Iremos publicando cada proyecto a medida que esté listo para mostrarse.",
+  homeTitle: "Soluciones en producción para negocios reales",
+  lead: "Cada caso parte de un reto concreto de operación. Así lo resolvimos, con qué tecnología y dónde está funcionando hoy.",
+  statLive: "En producción",
+  statSectors: "Sectores",
+  selectorLabel: "Casos de éxito",
+  problemLabel: "El reto",
+  solutionLabel: "La solución",
+  outcomeLabel: "El resultado",
+  liveBadge: "En producción",
+  nextTitle: "¿Tu proyecto es el próximo?",
+  nextCta: "Hablemos",
+  ctaTitle: "¿Tienes un reto parecido?",
+  ctaText: "Cuéntanos el contexto y te proponemos una ruta técnica clara.",
   placeholderNote:
     "Los siguientes bloques muestran la estructura con la que presentaremos cada proyecto. No representan clientes reales.",
   liveLabel: "Abrir proyecto",
   caseLabel: "Ver detalle",
+  caseFullLabel: "Ver caso completo",
   emptyCta: "¿Tienes un proyecto similar? Hablemos",
   galleryPrev: "Imagen anterior",
   galleryNext: "Imagen siguiente",
+  galleryThumb: "Ver captura",
 } as const;
 
 export const footerContent = {

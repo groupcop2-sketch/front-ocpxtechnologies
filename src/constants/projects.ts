@@ -16,6 +16,8 @@ export type Project = {
   architecture: string;
   technologies: readonly string[];
   result: string;
+  /** Resultado breve y verificable para la vitrina de la home. */
+  outcome: string;
 };
 
 /**
@@ -47,6 +49,8 @@ export const projects: readonly Project[] = [
     technologies: ["Aplicación web", "Autenticación", "Vercel"],
     result:
       "El producto está publicado en producción y disponible para acceder al panel de la liga. No incluimos métricas de uso, número de usuarios ni resultados que no hayamos verificado.",
+    outcome:
+      "Producto publicado en producción y disponible para acceder al panel de la liga.",
   },
   {
     slug: "auctionator",
@@ -75,6 +79,8 @@ export const projects: readonly Project[] = [
     technologies: ["Angular", ".NET", "SQL Server"],
     result:
       "El sistema está publicado en producción en app.webauctionator.com y concentra la operación de inventario y venta de equipos de radiología. No incluimos volúmenes de venta ni métricas que no hayamos verificado.",
+    outcome:
+      "Sistema en producción que concentra la operación de inventario y venta de equipos de radiología.",
   },
   {
     slug: "mrgoma-tires",
@@ -99,6 +105,8 @@ export const projects: readonly Project[] = [
     technologies: ["ASP.NET", "SQL Server"],
     result:
       "La intranet está publicada en intranet.mrgomatires.com. No incluimos volúmenes de inventario ni cifras de venta que no hayamos verificado.",
+    outcome:
+      "Intranet publicada en producción para la gestión de inventario y ventas.",
   },
   {
     slug: "mindheal-colombia",
@@ -131,6 +139,8 @@ export const projects: readonly Project[] = [
     technologies: ["React", "Node.js"],
     result:
       "El servicio está publicado en mindhealcolombia.online como iniciativa solidaria de salud mental post-terremoto. No incluimos número de consultas, voluntarios ni métricas que no hayamos verificado.",
+    outcome:
+      "Servicio publicado como iniciativa solidaria de salud mental post-terremoto.",
   },
 ] as const;
 
